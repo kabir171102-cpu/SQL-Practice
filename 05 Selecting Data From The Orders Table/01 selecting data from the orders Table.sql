@@ -8,3 +8,6 @@ SELECT * FROM orders WHERE city = 'Delhi';
 -- Filter orders by discount_percent < 10 --
 SELECT * FROM orders WHERE discount_percent < 10;
 
+-- Filter orders by Date -
+SELECT * FROM orders WHERE order_date = '2026-01-10';
+
