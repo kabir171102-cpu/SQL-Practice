@@ -20,4 +20,7 @@ SELECT * FROM orders WHERE payment_mode = 'UPI';
 -- Filter two payment_mode type in data -
 SELECT * FROM orders WHERE payment_mode IN ('UPI' , 'Cash');
 
+-- Using OR operator for filtering Data -
+SELECT * FROM orders WHERE order_status = 'Delivered' OR order_status = 'Shipped';
+
 
