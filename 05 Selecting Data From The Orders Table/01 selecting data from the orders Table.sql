@@ -28,3 +28,6 @@ SELECT order_id, customer_name FROM orders;
 
 -- Using AND operator Select two condition columns data -
 SELECT * FROM orders WHERE payment_mode = 'UPI' AND order_status = 'Cancelled';
+
+-- Select all NULL data from orders Table -
+SELECT * FROM orders WHERE delivery_date IS NULL;
