@@ -17,4 +17,7 @@ SELECT * FROM orders WHERE order_date BETWEEN '2026-01-30' and '2026-12-30';
 -- Filter data by payment_mode -
 SELECT * FROM orders WHERE payment_mode = 'UPI';
 
+-- Filter two payment_mode type in data -
+SELECT * FROM orders WHERE payment_mode IN ('UPI' , 'Cash');
+
 
