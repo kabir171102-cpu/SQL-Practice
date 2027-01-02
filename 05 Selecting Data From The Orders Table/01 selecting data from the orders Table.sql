@@ -11,3 +11,7 @@ SELECT * FROM orders WHERE discount_percent < 10;
 -- Filter orders by Date -
 SELECT * FROM orders WHERE order_date = '2026-01-10';
 
+-- Using BETWEEN filter orders data by DATE -
+SELECT * FROM orders WHERE order_date BETWEEN '2026-01-30' and '2026-12-30';
+
+
