@@ -23,4 +23,5 @@ SELECT * FROM orders WHERE payment_mode IN ('UPI' , 'Cash');
 -- Using OR operator for filtering Data -
 SELECT * FROM orders WHERE order_status = 'Delivered' OR order_status = 'Shipped';
 
-
+-- Select two or more columns from orders -
+SELECT order_id, customer_name FROM orders;
